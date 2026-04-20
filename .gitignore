@@ -1,12 +1,31 @@
+# Python
 __pycache__/
-*.pyc
-.env
-.DS_Store
-ncu_regulations.db
-check.py
-benchmark_data_ta.json
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environment
 venv/
-build_kg_answer.py
-query_system_answer.py
-hf_model_cache
-archive
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Model cache (large files)
+hf_model_cache/
+
+# Database files
+*.db
+
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db
